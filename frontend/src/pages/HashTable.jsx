@@ -585,9 +585,12 @@ const HashTableVisualization = () => {
 
             <main className="max-w-7xl mx-auto px-6 py-12 space-y-16">
                 <section>
-                    <h2 className="text-4xl font-bold mb-6 text-center bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-                        💡 Why Hash Tables Matter
-                    </h2>
+                    <h2 class="text-4xl font-bold mb-6 text-center">
+  <span>💡</span>
+  <span class="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+    Why Hash Tables Matter
+  </span>
+</h2>
                     <div className="bg-gray-800 p-8 rounded-2xl shadow-2xl border-l-8 border-blue-500">
                         <p className="text-xl leading-relaxed text-gray-300 italic">
                             {sections.student_hook}
@@ -616,9 +619,12 @@ const HashTableVisualization = () => {
                 </section>
                 
                 <section>
-                    <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
-                        💥 Handling Collisions
-                    </h2>
+                   <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>💥</span>
+  <span class="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
+    Handling Collisions
+  </span>
+</h2>
                      <div className="bg-gray-800 p-8 rounded-2xl shadow-xl mb-8 border-l-8 border-blue-500">
                         <p className="text-lg leading-relaxed text-gray-300 mb-6">
                             {sections.collision_handling.concept}
@@ -660,9 +666,12 @@ const HashTableVisualization = () => {
                 </div>
 
                 <section>
-                    <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-teal-300 to-cyan-300 bg-clip-text text-transparent">
-                        🏢 Industry Applications
-                    </h2>
+                   <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🏢</span>
+  <span class="bg-gradient-to-r from-teal-300 to-cyan-300 bg-clip-text text-transparent">
+    Industry Applications
+  </span>
+</h2>
                     <div className="bg-gray-800 p-8 rounded-2xl shadow-xl">
                         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
                             {sections.industry_applications.map((app, index) => (
@@ -675,9 +684,12 @@ const HashTableVisualization = () => {
                 </section>
 
                 <section>
-                    <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-rose-400 to-orange-400 bg-clip-text text-transparent">
-                        💻 Real-World Code Examples
-                    </h2>
+<h2 class="text-4xl font-bold mb-8 text-center">
+  <span>💻</span>
+  <span class="bg-gradient-to-r from-rose-400 to-orange-400 bg-clip-text text-transparent">
+    Real-World Code Examples
+  </span>
+</h2>
                     <div className="bg-gray-800 rounded-2xl shadow-2xl overflow-hidden">
                         <div className="bg-gray-700 p-4">
                             <div className="flex flex-wrap justify-center gap-2">
@@ -701,9 +713,12 @@ const HashTableVisualization = () => {
                 </section>
                 
                 <section>
-                    <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-slate-400 to-gray-400 bg-clip-text text-transparent">
-                        ⚡ Performance Analysis
-                    </h2>
+                   <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>⚡</span>
+  <span class="bg-gradient-to-r from-slate-400 to-gray-400 bg-clip-text text-transparent">
+    Performance Analysis
+  </span>
+</h2>
                     <div className="bg-gray-800 rounded-2xl shadow-2xl overflow-hidden">
                         <table className="w-full text-center">
                             <thead className="bg-gray-700">
@@ -727,9 +742,12 @@ const HashTableVisualization = () => {
                 </section>
 
                 <section>
-                    <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">
-                        🎤 Interview Questions & Answers
-                    </h2>
+                    <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🎤</span>
+  <span class="bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">
+    Interview Questions & Answers
+  </span>
+</h2>
                     <div className="space-y-4">
                         {sections.interview_questions.map((qa, index) => (
                             <div key={index} className="bg-gray-800 rounded-2xl shadow-lg overflow-hidden">
@@ -764,9 +782,12 @@ const HashTableVisualization = () => {
                 </section>
 
                 <section>
-                    <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-violet-400 to-pink-400 bg-clip-text text-transparent">
-                        🚀 Hands-on Project Ideas
-                    </h2>
+                    <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🚀</span>
+  <span class="bg-gradient-to-r from-violet-400 to-pink-400 bg-clip-text text-transparent">
+    Hands-on Project Ideas
+  </span>
+</h2>
                     <div className="grid md:grid-cols-2 gap-8">
                         {sections.project_ideas.map((project, index) => (
                             <div key={index} className="bg-gray-800 p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-violet-500">

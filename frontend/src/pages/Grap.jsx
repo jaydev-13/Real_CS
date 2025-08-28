@@ -291,9 +291,12 @@ const GraphsPage = () => {
       <main className="max-w-7xl mx-auto px-6 py-12 space-y-16">
         {/* Student Hook */}
         <section className="transform hover:scale-105 transition-transform duration-300">
-          <h2 className="text-4xl font-bold mb-6 text-center bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-            🌐 Why Graphs Matter
-          </h2>
+          <h2 class="text-4xl font-bold mb-6 text-center">
+  <span>🌐</span>
+  <span class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+    Why Graphs Matter
+  </span>
+</h2>
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-2xl border-l-8 border-blue-500">
             <p className="text-xl leading-relaxed text-gray-700 dark:text-gray-200 italic">
               {sections.student_hook}

@@ -798,9 +798,12 @@ const CoinChangeVisualization = () => {
       <main className="max-w-7xl mx-auto px-6 py-12 space-y-16">
         {/* Student Hook */}
         <section className="transform hover:scale-105 transition-transform duration-300">
-          <h2 className="text-4xl font-bold mb-6 text-center bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">
-            🎯 Why Dynamic Programming Matters
-          </h2>
+          <h2 class="text-4xl font-bold mb-6 text-center">
+  <span>🎯</span>
+  <span class="bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">
+    Why Dynamic Programming Matters
+  </span>
+</h2>
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-2xl border-l-8 border-purple-500">
             <p className="text-xl leading-relaxed text-gray-700 dark:text-gray-200 italic">
               {sections.student_hook}
@@ -810,9 +813,12 @@ const CoinChangeVisualization = () => {
 
         {/* Interactive Visualizations */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
-            🎮 Interactive DP Demonstrations
-          </h2>
+        <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🎮</span>
+  <span class="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
+    Interactive DP Demonstrations
+  </span>
+</h2>
 
           <div className="space-y-8">
             <FibonacciVisualization />
@@ -823,9 +829,12 @@ const CoinChangeVisualization = () => {
 
         {/* Core Concepts - Memoization */}
         <section>
-          <h2 className="text-5xl font-bold mb-8 text-center bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-            🧠 Memoization - Top-Down Approach
-          </h2>
+          <h2 class="text-5xl font-bold mb-8 text-center">
+  <span>🧠</span>
+  <span class="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+    Memoization - Top-Down Approach
+  </span>
+</h2>
 
           {/* Memoization Concept */}
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl mb-8 border-l-8 border-blue-500">
@@ -889,9 +898,12 @@ const CoinChangeVisualization = () => {
 
         {/* Core Concepts - Tabulation */}
         <section>
-          <h2 className="text-5xl font-bold mb-8 text-center bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
-            📊 Tabulation - Bottom-Up Approach
-          </h2>
+          <h2 class="text-5xl font-bold mb-8 text-center">
+  <span>📊</span>
+  <span class="bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
+    Tabulation - Bottom-Up Approach
+  </span>
+</h2>
 
           {/* Tabulation Concept */}
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl mb-8 border-l-8 border-green-500">
@@ -955,9 +967,12 @@ const CoinChangeVisualization = () => {
 
         {/* Optimal Substructure */}
         <section>
-          <h2 className="text-5xl font-bold mb-8 text-center bg-gradient-to-r from-orange-600 to-red-600 bg-clip-text text-transparent">
-            🎯 Optimal Substructure Property
-          </h2>
+          <h2 class="text-5xl font-bold mb-8 text-center">
+  <span>🎯</span>
+  <span class="bg-gradient-to-r from-orange-600 to-red-600 bg-clip-text text-transparent">
+    Optimal Substructure Property
+  </span>
+</h2>
 
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl mb-8 border-l-8 border-orange-500">
             <h3 className="text-2xl font-bold mb-4 text-orange-700 dark:text-orange-300">
@@ -998,9 +1013,12 @@ const CoinChangeVisualization = () => {
 
         {/* Industry Applications */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-violet-600 to-pink-600 bg-clip-text text-transparent">
-            🏢 Dynamic Programming in Industry
-          </h2>
+          <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🏢</span>
+  <span class="bg-gradient-to-r from-violet-600 to-pink-600 bg-clip-text text-transparent">
+    Dynamic Programming in Industry
+  </span>
+</h2>
 
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl">
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -1020,9 +1038,12 @@ const CoinChangeVisualization = () => {
 
         {/* Code Examples */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-rose-600 to-orange-600 bg-clip-text text-transparent">
-            💻 Real-World Code Examples
-          </h2>
+          <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>💻</span>
+  <span class="bg-gradient-to-r from-rose-600 to-orange-600 bg-clip-text text-transparent">
+    Real-World Code Examples
+  </span>
+</h2>
 
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl overflow-hidden">
             {/* Language Selector */}
@@ -1062,9 +1083,12 @@ const CoinChangeVisualization = () => {
 
         {/* Time & Space Complexity Analysis */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-slate-600 to-gray-600 bg-clip-text text-transparent">
-            ⚡ Performance Analysis
-          </h2>
+          <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>⚡</span>
+  <span class="bg-gradient-to-r from-slate-600 to-gray-600 bg-clip-text text-transparent">
+    Performance Analysis
+  </span>
+</h2>
 
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl overflow-hidden">
             <div className="overflow-x-auto">
@@ -1156,9 +1180,12 @@ const CoinChangeVisualization = () => {
 
         {/* Interview Questions */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-amber-600 to-red-600 bg-clip-text text-transparent">
-            🎤 Interview Questions & Answers
-          </h2>
+          <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🎤</span>
+  <span class="bg-gradient-to-r from-amber-600 to-red-600 bg-clip-text text-transparent">
+    Interview Questions & Answers
+  </span>
+</h2>
 
           <div className="space-y-4">
             {sections.interview_questions.map((qa, index) => (
@@ -1227,9 +1254,12 @@ const CoinChangeVisualization = () => {
 
         {/* Project Ideas */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-violet-600 to-pink-600 bg-clip-text text-transparent">
-            🚀 Hands-on Project Ideas
-          </h2>
+         <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🚀</span>
+  <span class="bg-gradient-to-r from-violet-600 to-pink-600 bg-clip-text text-transparent">
+    Hands-on Project Ideas
+  </span>
+</h2>
 
           <div className="grid md:grid-cols-2 gap-8">
             {sections.project_ideas.map((project, index) => (

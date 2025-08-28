@@ -627,9 +627,12 @@ export default function HeapPage() {
 
       <main className="max-w-7xl mx-auto px-6 py-12 space-y-16">
         <section className="transform hover:scale-105 transition-transform duration-300">
-          <h2 className="text-4xl font-bold mb-6 text-center bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-            🎯 Why Heaps Matter
-          </h2>
+         <h2 class="text-4xl font-bold mb-6 text-center">
+  <span>🎯</span>
+  <span class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+    Why Heaps Matter
+  </span>
+</h2>
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-2xl border-l-8 border-blue-500">
             <p className="text-xl leading-relaxed text-gray-700 dark:text-gray-200 italic">
               {sections.student_hook}
@@ -639,9 +642,12 @@ export default function HeapPage() {
 
         {/* Min-Heap Section */}
         <section>
-          <h2 className="text-5xl font-bold mb-8 text-center bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
-            🥇 Min-Heaps - Smallest on Top
-          </h2>
+          <h2 class="text-5xl font-bold mb-8 text-center">
+  <span>🥇</span>
+  <span class="bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
+    Min-Heaps - Smallest on Top
+  </span>
+</h2>
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl mb-8 border-l-8 border-green-500">
             <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-300">💡 Understanding Min-Heaps</h3>
             <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-200 mb-4">
@@ -691,9 +697,12 @@ export default function HeapPage() {
 
         {/* Max-Heap Section with Interactive Demo */}
         <section>
-            <h2 className="text-5xl font-bold mb-8 text-center bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-              🏆 Max-Heaps - Biggest on Top
-            </h2>
+            <h2 class="text-5xl font-bold mb-8 text-center">
+  <span>🏆</span>
+  <span class="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+    Max-Heaps - Biggest on Top
+  </span>
+</h2>
             <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl mb-8 border-l-8 border-blue-500">
               <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-300">💡 Understanding Max-Heaps</h3>
               <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-200 mb-4">
@@ -747,9 +756,12 @@ export default function HeapPage() {
         
         {/* Performance Analysis */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-slate-600 to-gray-600 bg-clip-text text-transparent">
-            ⚡ Performance Analysis
-          </h2>
+          <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>⚡</span>
+  <span class="bg-gradient-to-r from-slate-600 to-gray-600 bg-clip-text text-transparent">
+    Performance Analysis
+  </span>
+</h2>
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl overflow-hidden">
             <table className="w-full text-xs sm:text-sm md:text-base">
               <thead className="bg-gray-100 dark:bg-gray-700">
@@ -788,9 +800,12 @@ export default function HeapPage() {
 
         {/* Code Examples */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-rose-600 to-orange-600 bg-clip-text text-transparent">
-            💻 Real-World Code Examples
-          </h2>
+          <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>💻</span>
+  <span class="bg-gradient-to-r from-rose-600 to-orange-600 bg-clip-text text-transparent">
+    Real-World Code Examples
+  </span>
+</h2>
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl overflow-hidden">
             <div className="bg-gray-100 dark:bg-gray-700 p-4">
               <div className="flex flex-wrap justify-center gap-2">
@@ -811,9 +826,12 @@ export default function HeapPage() {
 
         {/* Interview Questions */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-amber-600 to-red-600 bg-clip-text text-transparent">
-            🎤 Interview Questions & Answers
-          </h2>
+         <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🎤</span>
+  <span class="bg-gradient-to-r from-amber-600 to-red-600 bg-clip-text text-transparent">
+    Interview Questions & Answers
+  </span>
+</h2>
           <div className="space-y-4">
             {sections.interview_questions.map((qa, index) => (
               <div key={index} className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg overflow-hidden">
@@ -844,9 +862,12 @@ export default function HeapPage() {
         
         {/* Project Ideas */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-violet-600 to-pink-600 bg-clip-text text-transparent">
-            🚀 Hands-on Project Ideas
-          </h2>
+          <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🚀</span>
+  <span class="bg-gradient-to-r from-violet-600 to-pink-600 bg-clip-text text-transparent">
+    Hands-on Project Ideas
+  </span>
+</h2>
           <div className="grid md:grid-cols-2 gap-8">
             {sections.project_ideas.map((project, index) => (
               <div key={index} className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 border-t-4 border-violet-500">

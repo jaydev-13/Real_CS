@@ -903,9 +903,12 @@ const TreeVisualization = () => {
       <main className="max-w-7xl mx-auto px-6 py-12 space-y-16">
         {/* Student Hook */}
         <section className="transform hover:scale-105 transition-transform duration-300">
-          <h2 className="text-4xl font-bold mb-6 text-center bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">
-            🎯 Why Binary Trees Matter
-          </h2>
+         <h2 class="text-4xl font-bold mb-6 text-center">
+  <span>🎯</span>
+  <span class="bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">
+    Why Binary Trees Matter
+  </span>
+</h2>
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-2xl border-l-8 border-purple-500">
             <p className="text-xl leading-relaxed text-gray-700 dark:text-gray-200 italic">
               {sections.student_hook}
@@ -915,9 +918,12 @@ const TreeVisualization = () => {
 
         {/* Binary Tree Fundamentals */}
         <section>
-          <h2 className="text-5xl font-bold mb-8 text-center bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">
-            🌳 Binary Tree Fundamentals
-          </h2>
+         <h2 class="text-5xl font-bold mb-8 text-center">
+  <span>🌳</span>
+  <span class="bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">
+    Binary Tree Fundamentals
+  </span>
+</h2>
           
           {/* Concept */}
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl mb-8 border-l-8 border-purple-500">
@@ -1032,9 +1038,12 @@ const TreeVisualization = () => {
 
         {/* Code Examples */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">
-            💻 Implementation Examples
-          </h2>
+          <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>💻</span>
+  <span class="bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">
+    Implementation Examples
+  </span>
+</h2>
           
           {/* Language Selector */}
           <div className="flex flex-wrap justify-center gap-4 mb-8">
@@ -1087,10 +1096,12 @@ const TreeVisualization = () => {
 
         {/* Interview Questions */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
-            🎤 Interview Questions
-          </h2>
-          
+         <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🎤</span>
+  <span class="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+    Interview Questions
+  </span>
+</h2>
           <div className="space-y-4">
             {sections.interview_questions.map((qa, index) => (
               <div key={index} className="bg-white dark:bg-gray-800 rounded-2xl shadow-xl overflow-hidden">
@@ -1133,9 +1144,12 @@ const TreeVisualization = () => {
 
         {/* Project Ideas */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-pink-600 to-rose-600 bg-clip-text text-transparent">
-            🚀 Project Ideas
-          </h2>
+         <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🚀</span>
+  <span class="bg-gradient-to-r from-pink-600 to-rose-600 bg-clip-text text-transparent">
+    Project Ideas
+  </span>
+</h2>
           
           <div className="grid md:grid-cols-2 gap-8">
             {sections.project_ideas.map((project, index) => (

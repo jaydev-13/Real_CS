@@ -504,9 +504,12 @@ export default function EnhancedTreePage() {
       <main className="max-w-7xl mx-auto px-6 py-12 space-y-16">
         {/* Student Hook */}
         <section className="transform hover:scale-105 transition-transform duration-300">
-          <h2 className="text-4xl font-bold mb-6 text-center bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-            🎯 Why Trees Matter
-          </h2>
+          <h2 class="text-4xl font-bold mb-6 text-center">
+  <span>🎯</span>
+  <span class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+    Why Trees Matter
+  </span>
+</h2>
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-2xl border-l-8 border-blue-500">
             <p className="text-xl leading-relaxed text-gray-700 dark:text-gray-200 italic">
               {sections.student_hook}
@@ -516,9 +519,12 @@ export default function EnhancedTreePage() {
 
         {/* General Tree Section */}
         <section>
-          <h2 className="text-5xl font-bold mb-8 text-center bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-            🌳 Trees - Hierarchical Data Structure
-          </h2>
+          <h2 class="text-5xl font-bold mb-8 text-center">
+  <span>🌳</span>
+  <span class="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+    Trees - Hierarchical Data Structure
+  </span>
+</h2>
 
           {/* General Concept */}
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl mb-8 border-l-8 border-blue-500">
@@ -578,9 +584,12 @@ export default function EnhancedTreePage() {
 
         {/* Binary Tree Section */}
         <section>
-          <h2 className="text-5xl font-bold mb-8 text-center bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
-            🌿 Binary Trees - Specialized Trees
-          </h2>
+          <h2 class="text-5xl font-bold mb-8 text-center">
+  <span>🌿</span>
+  <span class="bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
+    Binary Trees - Specialized Trees
+  </span>
+</h2>
 
           {/* Binary Tree Concept */}
           <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl mb-8 border-l-8 border-green-500">
@@ -616,9 +625,12 @@ export default function EnhancedTreePage() {
 
         {/* Code Examples */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-rose-600 to-orange-600 bg-clip-text text-transparent">
-            💻 Real-World Code Examples
-          </h2>
+         <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>💻</span>
+  <span class="bg-gradient-to-r from-rose-600 to-orange-600 bg-clip-text text-transparent">
+    Real-World Code Examples
+  </span>
+</h2>
 
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl overflow-hidden">
             {/* Language Selector */}
@@ -655,10 +667,12 @@ export default function EnhancedTreePage() {
 
         {/* Time & Space Complexity Analysis */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-slate-600 to-gray-600 bg-clip-text text-transparent">
-            ⚡ Performance Analysis
-          </h2>
-
+          <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>⚡</span>
+  <span class="bg-gradient-to-r from-slate-600 to-gray-600 bg-clip-text text-transparent">
+    Performance Analysis
+  </span>
+</h2>
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl overflow-hidden">
             <table className="w-full text-xs sm:text-sm md:text-base">
               <thead className="bg-gray-100 dark:bg-gray-700">
@@ -702,9 +716,12 @@ export default function EnhancedTreePage() {
 
         {/* Interview Questions */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-amber-600 to-red-600 bg-clip-text text-transparent">
-            🎤 Interview Questions & Answers
-          </h2>
+          <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🎤</span>
+  <span class="bg-gradient-to-r from-amber-600 to-red-600 bg-clip-text text-transparent">
+    Interview Questions & Answers
+  </span>
+</h2>
 
           <div className="space-y-4">
             {sections.interview_questions.map((qa, index) => (
@@ -760,9 +777,12 @@ export default function EnhancedTreePage() {
 
         {/* Project Ideas */}
         <section>
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-violet-600 to-pink-600 bg-clip-text text-transparent">
-            🚀 Hands-on Project Ideas
-          </h2>
+         <h2 class="text-4xl font-bold mb-8 text-center">
+  <span>🚀</span>
+  <span class="bg-gradient-to-r from-violet-600 to-pink-600 bg-clip-text text-transparent">
+    Hands-on Project Ideas
+  </span>
+</h2>
 
           <div className="grid md:grid-cols-2 gap-8">
             {sections.project_ideas.map((project, index) => (
